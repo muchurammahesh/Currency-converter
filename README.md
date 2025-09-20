@@ -4,6 +4,7 @@ A simple and interactive **Currency Converter** tool that allows users to conver
 Useful for **international transactions, travel budgeting, and financial analysis**.
 
 ---
+<img width="1895" height="905" alt="Screenshot 2025-09-17 220918" src="https://github.com/user-attachments/assets/60abb401-0d6d-4159-b878-45a304639d94" />
 
 ## 🚀 Features
 
